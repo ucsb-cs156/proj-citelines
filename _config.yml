@@ -20,4 +20,4 @@ repo_name: "TBD"
 repo: ucsb-cs156/proj-citelines
 owner: ucsb-cs156
 repo_name: proj-citelines
-pull_requests: [{"author":{"id":"MDQ6VXNlcjExMTkwMTc=","is_bot":false,"login":"pconrad","name":"Phill Conrad"},"backend":false,"frontend":false,"frontendSrc":false,"headRefName":"pc-167-rebuild-chromatic-choice","number":168,"title":"Rebuild wrapper: add the choice to run Chromatic, off by default","url":"https://github.com/ucsb-cs156/proj-citelines/pull/168"}]
+pull_requests: []
