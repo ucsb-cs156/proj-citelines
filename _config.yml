@@ -9,4 +9,4 @@ title: Documentation
 repo: ucsb-cs156/proj-citelines
 owner: ucsb-cs156
 repo_name: proj-citelines
-pull_requests: [{"author":{"id":"MDQ6VXNlcjExMTkwMTc=","is_bot":false,"login":"pconrad","name":"Phill Conrad"},"backend":false,"frontend":true,"frontendSrc":false,"headRefName":"pc-169-remove-docs-index","number":170,"title":"Remove frontend/docs-index (the index page now comes from ucsb-cs156/workflows)","url":"https://github.com/ucsb-cs156/proj-citelines/pull/170"}]
+pull_requests: []
