@@ -9,4 +9,4 @@ title: Documentation
 repo: ucsb-cs156/proj-citelines
 owner: ucsb-cs156
 repo_name: proj-citelines
-pull_requests: []
+pull_requests: [{"author":{"id":"MDQ6VXNlcjExMTkwMTc=","is_bot":false,"login":"pconrad","name":"Phill Conrad"},"backend":false,"frontend":false,"frontendSrc":false,"headRefName":"copilot/add-frontend-chromatic-config-json","number":172,"title":"[WIP] Add frontend/chromatic.config.json to align with other project repos","url":"https://github.com/ucsb-cs156/proj-citelines/pull/172"}]
