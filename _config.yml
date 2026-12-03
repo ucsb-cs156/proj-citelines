@@ -9,4 +9,4 @@ title: Documentation
 repo: ucsb-cs156/proj-citelines
 owner: ucsb-cs156
 repo_name: proj-citelines
-pull_requests: [{"author":{"id":"MDQ6VXNlcjExMTkwMTc=","is_bot":false,"login":"pconrad","name":"Phill Conrad"},"backend":false,"frontend":false,"frontendSrc":false,"headRefName":"pc-173-force-rebuild","number":174,"title":"Chromatic workflows 53 and 55: add a Force rebuild checkbox for manual runs","url":"https://github.com/ucsb-cs156/proj-citelines/pull/174"}]
+pull_requests: []
