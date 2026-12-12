@@ -3,6 +3,7 @@ const config = {
   addons: [
     "@storybook/addon-links",
     "@storybook/addon-docs",
+    "@storybook/addon-a11y",
     "@chromatic-com/storybook",
     "msw-storybook-addon",
   ],
