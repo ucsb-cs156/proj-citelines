@@ -1,0 +1,6 @@
+---
+report_result: passed
+report_written: true
+report_score: 97.9
+---
+{"result": "passed", "report_written": true, "score": 97.9, "commit": "8706c22f6886603ce56255088c0707765686b80a", "run": "https://github.com/ucsb-cs156/proj-citelines/actions/runs/49039777694"}
